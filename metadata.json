@@ -1,0 +1,6 @@
+{
+  "name": "RBAC Secure Hub",
+  "description": "A full-stack RBAC dashboard integrating React with Express, featuring role-based UI restriction and session-based authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
